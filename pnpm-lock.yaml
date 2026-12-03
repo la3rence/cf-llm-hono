@@ -16,7 +16,7 @@ importers:
         version: 0.24.1
       ai:
         specifier: 3.4.33
-        version: 3.4.33(openai@4.104.0(ws@8.18.0)(zod@3.25.76))(react@18.2.0)(solid-js@1.8.16)(sswr@2.1.0(svelte@4.2.14))(svelte@4.2.14)(vue@3.4.22(typescript@5.4.5))(zod@3.25.76)
+        version: 3.4.33(openai@4.104.0(ws@8.18.0)(zod@3.25.76))(react@18.2.0)(sswr@2.1.0(svelte@4.2.14))(svelte@4.2.14)(vue@3.4.22)(zod@3.25.76)
       buffer:
         specifier: ^6.0.3
         version: 6.0.3
@@ -32,7 +32,7 @@ importers:
         version: 4.20250826.0
       prettier:
         specifier: ^3.1.0
-        version: 3.8.1
+        version: 3.10.2
       wrangler:
         specifier: ^4.0.0
         version: 4.60.0(@cloudflare/workers-types@4.20250826.0)
@@ -859,8 +859,8 @@ packages:
     resolution: {integrity: sha512-3Ybi1tAuwAP9s0r1UQ2J4n5Y0G05bJkpUIO0/bI9MhwmD70S5aTWbXGBwxHrelT+XM1k6dM0pk+SwNkpTRN7Pg==}
     engines: {node: ^10 || ^12 || >=14}
 
-  prettier@3.8.1:
-    resolution: {integrity: sha512-UOnG6LftzbdaHZcKoPFtOcCKztrQ57WkHDeRD9t/PTQtmT0NHSeWWepj6pS0z/N7+08BHFDQVUrfmfMRcZwbMg==}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -876,22 +876,9 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
-  seroval-plugins@1.5.0:
-    resolution: {integrity: sha512-EAHqADIQondwRZIdeW2I636zgsODzoBDwb3PT/+7TLDWyw1Dy/Xv7iGUIEXXav7usHDE9HVhOU61irI3EnyyHA==}
-    engines: {node: '>=10'}
-    peerDependencies:
-      seroval: ^1.0
-
-  seroval@1.5.0:
-    resolution: {integrity: sha512-OE4cvmJ1uSPrKorFIH9/w/Qwuvi/IMcGbv5RKgcJ/zjA/IohDLU6SVaxFN9FwajbP7nsX0dQqMDes1whk3y+yw==}
-    engines: {node: '>=10'}
-
   sharp@0.34.5:
     resolution: {integrity: sha512-Ou9I5Ft9WNcCbXrU9cMgPBcCK8LiwLqcbywW3t4oDV37n1pzpuNLsYiAV8eODnjbtQlSDwZ2cUEeQz4E54Hltg==}
     engines: {node: ^18.17.0 || ^20.3.0 || >=21.0.0}
-
-  solid-js@1.8.16:
-    resolution: {integrity: sha512-rja94MNU9flF3qQRLNsu60QHKBDKBkVE1DldJZPIfn2ypIn3NV2WpSbGTQIvsyGPBo+9E2IMjwqnqpbgfWuzeg==}
 
   source-map-js@1.2.1:
     resolution: {integrity: sha512-UXWMKhLOwVKb728IUtQPXxfYU+usdybtUrK/8uGE8CQMvrhOpwvzDBwj0QhSL7MQc7vIsISBG8VQ8+IDQxpfQA==}
@@ -932,11 +919,6 @@ packages:
 
   tslib@2.8.1:
     resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
-
-  typescript@5.4.5:
-    resolution: {integrity: sha512-vcI4UpRgg81oIRUFwR0WSIHKt11nJ7SAVlYNIu+QpqeyXP+gpQJy/Z4+F0aGxSE4MqwjyXvW/TzgkLAx2AGHwQ==}
-    engines: {node: '>=14.17'}
-    hasBin: true
 
   undici-types@5.26.5:
     resolution: {integrity: sha512-JlCMO+ehdEIKqlFxk6IfVoAUVmgz7cU7zD/h9XZ0qzeosSHmUJVOzSQvvYSYWXkFXC+IfLKSIffhv0sVZup6pA==}
@@ -1037,12 +1019,10 @@ snapshots:
       react: 18.2.0
       zod: 3.25.76
 
-  '@ai-sdk/solid@0.0.54(solid-js@1.8.16)(zod@3.25.76)':
+  '@ai-sdk/solid@0.0.54(zod@3.25.76)':
     dependencies:
       '@ai-sdk/provider-utils': 1.0.22(zod@3.25.76)
       '@ai-sdk/ui-utils': 0.0.50(zod@3.25.76)
-    optionalDependencies:
-      solid-js: 1.8.16
     transitivePeerDependencies:
       - zod
 
@@ -1066,13 +1046,13 @@ snapshots:
     optionalDependencies:
       zod: 3.25.76
 
-  '@ai-sdk/vue@0.0.59(vue@3.4.22(typescript@5.4.5))(zod@3.25.76)':
+  '@ai-sdk/vue@0.0.59(vue@3.4.22)(zod@3.25.76)':
     dependencies:
       '@ai-sdk/provider-utils': 1.0.22(zod@3.25.76)
       '@ai-sdk/ui-utils': 0.0.50(zod@3.25.76)
-      swrv: 1.0.4(vue@3.4.22(typescript@5.4.5))
+      swrv: 1.0.4(vue@3.4.22)
     optionalDependencies:
-      vue: 3.4.22(typescript@5.4.5)
+      vue: 3.4.22
     transitivePeerDependencies:
       - zod
 
@@ -1401,11 +1381,11 @@ snapshots:
       '@vue/shared': 3.4.22
       csstype: 3.2.3
 
-  '@vue/server-renderer@3.4.22(vue@3.4.22(typescript@5.4.5))':
+  '@vue/server-renderer@3.4.22(vue@3.4.22)':
     dependencies:
       '@vue/compiler-ssr': 3.4.22
       '@vue/shared': 3.4.22
-      vue: 3.4.22(typescript@5.4.5)
+      vue: 3.4.22
 
   '@vue/shared@3.4.22': {}
 
@@ -1419,15 +1399,15 @@ snapshots:
     dependencies:
       humanize-ms: 1.2.1
 
-  ai@3.4.33(openai@4.104.0(ws@8.18.0)(zod@3.25.76))(react@18.2.0)(solid-js@1.8.16)(sswr@2.1.0(svelte@4.2.14))(svelte@4.2.14)(vue@3.4.22(typescript@5.4.5))(zod@3.25.76):
+  ai@3.4.33(openai@4.104.0(ws@8.18.0)(zod@3.25.76))(react@18.2.0)(sswr@2.1.0(svelte@4.2.14))(svelte@4.2.14)(vue@3.4.22)(zod@3.25.76):
     dependencies:
       '@ai-sdk/provider': 0.0.26
       '@ai-sdk/provider-utils': 1.0.22(zod@3.25.76)
       '@ai-sdk/react': 0.0.70(react@18.2.0)(zod@3.25.76)
-      '@ai-sdk/solid': 0.0.54(solid-js@1.8.16)(zod@3.25.76)
+      '@ai-sdk/solid': 0.0.54(zod@3.25.76)
       '@ai-sdk/svelte': 0.0.57(svelte@4.2.14)(zod@3.25.76)
       '@ai-sdk/ui-utils': 0.0.50(zod@3.25.76)
-      '@ai-sdk/vue': 0.0.59(vue@3.4.22(typescript@5.4.5))(zod@3.25.76)
+      '@ai-sdk/vue': 0.0.59(vue@3.4.22)(zod@3.25.76)
       '@opentelemetry/api': 1.9.0
       eventsource-parser: 1.1.2
       json-schema: 0.4.0
@@ -1709,7 +1689,7 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.1
 
-  prettier@3.8.1: {}
+  prettier@3.10.2: {}
 
   react@18.2.0:
     dependencies:
@@ -1718,14 +1698,6 @@ snapshots:
   secure-json-parse@2.7.0: {}
 
   semver@7.7.3: {}
-
-  seroval-plugins@1.5.0(seroval@1.5.0):
-    dependencies:
-      seroval: 1.5.0
-    optional: true
-
-  seroval@1.5.0:
-    optional: true
 
   sharp@0.34.5:
     dependencies:
@@ -1757,13 +1729,6 @@ snapshots:
       '@img/sharp-win32-arm64': 0.34.5
       '@img/sharp-win32-ia32': 0.34.5
       '@img/sharp-win32-x64': 0.34.5
-
-  solid-js@1.8.16:
-    dependencies:
-      csstype: 3.2.3
-      seroval: 1.5.0
-      seroval-plugins: 1.5.0(seroval@1.5.0)
-    optional: true
 
   source-map-js@1.2.1: {}
 
@@ -1799,18 +1764,15 @@ snapshots:
 
   swrev@4.0.0: {}
 
-  swrv@1.0.4(vue@3.4.22(typescript@5.4.5)):
+  swrv@1.0.4(vue@3.4.22):
     dependencies:
-      vue: 3.4.22(typescript@5.4.5)
+      vue: 3.4.22
 
   throttleit@2.1.0: {}
 
   tr46@0.0.3: {}
 
   tslib@2.8.1:
-    optional: true
-
-  typescript@5.4.5:
     optional: true
 
   undici-types@5.26.5: {}
@@ -1825,15 +1787,13 @@ snapshots:
     dependencies:
       react: 18.2.0
 
-  vue@3.4.22(typescript@5.4.5):
+  vue@3.4.22:
     dependencies:
       '@vue/compiler-dom': 3.4.22
       '@vue/compiler-sfc': 3.4.22
       '@vue/runtime-dom': 3.4.22
-      '@vue/server-renderer': 3.4.22(vue@3.4.22(typescript@5.4.5))
+      '@vue/server-renderer': 3.4.22(vue@3.4.22)
       '@vue/shared': 3.4.22
-    optionalDependencies:
-      typescript: 5.4.5
 
   web-streams-polyfill@4.0.0-beta.3: {}
 
